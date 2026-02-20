@@ -1,0 +1,5 @@
+playwright
+requests
+pyotp
+deep-translator
+aiohttp

@@ -1,0 +1,2 @@
+# 账号格式: 邮箱----密码----辅助邮箱----2FA密钥
+# example@gmail.com----MyPass123----backup@email.com----ABCDEFGHIJKLMNOP
